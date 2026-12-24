@@ -13,7 +13,7 @@ O projeto busca aplicar conceitos de organização de código, separação de re
 - **C#** – Linguagem de programação.
 - **.NET** – Plataforma de desenvolvimento.
 - **SQL Server** – Sistema gerenciador de banco de dados.
-- **Visual Studio** – Ambiente de desenvolvimento.
+- **Visual Studio Community** – Ambiente de desenvolvimento.
 
 ## 🏗️ Estrutura do projeto
 

@@ -1,10 +1,10 @@
-# 🎓 Universidade 5by5
+# 🎓 Universidade Dot net
 
 Sistema desenvolvido em **C# com .NET** com o objetivo de praticar o desenvolvimento de aplicações integradas ao **SQL Server**, utilizando uma estrutura organizada em diferentes camadas.
 
 ## 📋 Sobre o projeto
 
-O Universidade 5by5 é um projeto de aprendizado voltado ao desenvolvimento de aplicações desktop e à integração entre aplicações .NET e bancos de dados relacionais.
+O Universidade Dot net é um projeto de aprendizado voltado ao desenvolvimento de aplicações desktop e à integração entre aplicações .NET e bancos de dados relacionais.
 
 O projeto busca aplicar conceitos de organização de código, separação de responsabilidades, manipulação de dados e comunicação com o banco de dados utilizando C#.
 
@@ -21,10 +21,10 @@ A solução está organizada em quatro projetos principais:
 
 | Projeto | Responsabilidade |
 |---|---|
-| `Univeridade5by5.View` | Camada responsável pela interface e interação com o usuário. |
-| `Universidade5by5.Data` | Camada responsável pelo acesso e comunicação com o banco de dados. |
-| `Universidade5by5.Models` | Contém as classes que representam as entidades e os dados do sistema. |
-| `Universidade5by5.Repository` | Responsável pela organização das operações de acesso e manipulação dos dados. |
+| `UniveridadeDotnet.View` | Camada responsável pela interface e interação com o usuário. |
+| `UniversidadeDotnet.Data` | Camada responsável pelo acesso e comunicação com o banco de dados. |
+| `UniversidadeDotnet.Models` | Contém as classes que representam as entidades e os dados do sistema. |
+| `UniversidadeDotnet.Repository` | Responsável pela organização das operações de acesso e manipulação dos dados. |
 
 Essa divisão permite separar as responsabilidades da aplicação, facilitando a manutenção, a organização e a evolução do código.
 
@@ -42,10 +42,10 @@ Para executar o projeto, é necessário ter instalado:
 1. Clone este repositório:
 
    ```bash
-   git clone https://github.com/Hannover22/Univeridade5by5.git
+   git clone https://github.com/Hannover22/UniveridadeDotnet.git
    ```
 
-2. Abra a solução `Univeridade5by5.slnx` no Visual Studio.
+2. Abra a solução `UniveridadeDotnet.slnx` no Visual Studio.
 
 3. Certifique-se de que o SQL Server esteja instalado e em execução.
 
@@ -53,7 +53,7 @@ Para executar o projeto, é necessário ter instalado:
 
 5. Verifique se o banco de dados e as tabelas necessários estão disponíveis.
 
-6. Compile a solução e execute o projeto `Univeridade5by5.View`.
+6. Compile a solução e execute o projeto `UniveridadeDotnet.View`.
 
 ## 🎯 Objetivos de aprendizado
 
